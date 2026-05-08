@@ -1,0 +1,677 @@
+body {
+    background-color: #000000;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+/* menu ---------------------------------------------------- */
+header {
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 7rem;
+    background-color: black;
+    opacity: 0.9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+
+}
+/*  --------------------------------------------------------------------------------------------- */
+.uno{
+  display: flex;
+  gap: 2rem;
+
+
+}
+.dos{
+    font-size: 1.5rem;
+    width: 10rem;
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+
+}
+
+.tres{
+    display: flex;
+    justify-content: center;
+}
+
+
+.btn-primary {
+    background-color: #ff640a;
+    border: none;
+    font-size: 1.5rem;
+
+
+}
+
+.btn-group{
+     background-color: #000000;
+    border: none;
+    font-size: 1.5rem;
+}
+
+/* ------------------------------------------------------------------------------------------------------------- */
+.logo3 {
+    display: none;
+    width: 5rem;
+    min-width: 5rem;
+    position: relative;
+
+}
+
+header img {
+    width: 100%;
+    height: 4rem;
+    position: relative;
+    left: 2rem;
+
+}
+
+
+.menubotones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boton00 button {
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boton0 button {
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    padding: 1vw 3vw;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5rem;
+
+}
+
+/* ----------------------------------------------------------------------- */
+
+/* interfas-------------------------------------------------------------- */
+
+/* section 1--------------------------------------------------------------------- */
+.cajauno {
+    background-image: url(jpg/fondoprincipal2.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 50rem;
+    /* ajusta este valor */
+    object-fit: cover;
+    display: block;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15rem;
+    position: relative;
+}
+
+.textouno {
+    color: #ffffff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0.2rem;
+    font-size: 1.5rem;
+    text-align: center;
+    position: relative;
+    top: 8rem;
+    margin: 3rem;
+
+}
+
+
+
+.boton1 {
+    background: #ff640a;
+    color: black;
+    border: none;
+    width: 88vw;
+    height: 4rem;
+    font-size: 1.5rem;
+    padding: 0.3rem 6rem;
+    border-radius: 5rem;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    bottom: 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    margin: 2rem;
+
+}
+
+.boton1 i {
+    color: #000000;
+    z-index: 4;
+
+}
+
+
+
+.parafouno {
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.4rem;
+    padding: 4rem;
+    position: relative;
+    bottom: 23rem;
+
+}
+
+.cajauno h3 {
+    color: #ff640a;
+    text-align: start;
+    font-size: 3vw;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.boton2 {
+    color: #ff640a;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: row-reverse;
+
+    position: absolute;
+    top: 50rem;
+    margin: 1rem;
+}
+
+.boton2 i {
+    color: #ff640a;
+    font-size: 2rem;
+
+}
+
+/* ------------------------------------------------------------------------------------- */
+/* section2---------------------------------------------------------------------------------- */
+.cajados {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    top: 10rem;
+
+}
+
+.textodos {
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 3rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.parafodos {
+    color: #ffffff;
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 1.8rem;
+}
+
+.boton3 {
+    color: #000000;
+    background-color: #ff640a;
+    border: 1px solid black;
+    border-radius: 5rem;
+    font-size: 1.5rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    padding: 1rem 20vw;
+    margin: 1rem;
+
+    display: flex;
+    flex-direction: row-reverse;
+
+}
+
+.boton3 i {
+    color: #000000;
+    font-size: 1.5rem;
+}
+
+/* ---------------------------------------------------------------------------------- */
+/* section3-------------------------------------------------------------------------- */
+.cajatres {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 10rem;
+
+}
+
+.miniimagenes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+
+}
+
+.img1 {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    width: 12vw;
+    height: 15rem;
+    max-width: 500rem;
+    min-width: 14rem;
+
+    margin: 0.5rem;
+
+
+}
+
+.img1 p {
+    color: #ffffff;
+    font-size: 1.6rem;
+}
+
+.im img {
+    height: 6rem;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+/* section 4--------------------------------------------------------------------------------------------------- */
+
+.cajacuatro {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    gap: 10rem;
+    font-size: 1.6rem;
+    margin: 1rem;
+    position: relative;
+    top: 10rem;
+}
+
+.cajacuatro h2 {
+    font-size: 3rem;
+    position: relative;
+    bottom: 7rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.minicaja1 {
+    width: 30rem;
+    height: 6rem;
+    border: 2px solid #ff640a;
+    border-radius: 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    bottom: 12rem;
+
+
+}
+
+.minicaja1 button {
+    background-color: #ff640a;
+    padding: 1rem 4rem;
+    border-radius: 5rem;
+    font-size: 1.5rem;
+
+}
+
+.minitexto {
+    font-size: 1rem;
+}
+
+.columnas1 {
+
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+
+
+}
+
+.c1 {
+    width: 37rem;
+    height: 70rem;
+    border: 2px solid #ff640a;
+    position: relative;
+    bottom: 19rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.9rem;
+    /* justify-items: center;  */
+}
+
+.aaa p {
+    color: #fdecbb;
+    position: relative;
+    top: 2rem;
+}
+
+.lll h2 {
+    font-size: 2.5rem;
+    position: relative;
+    top: 1rem;
+}
+
+.c1 .ooo {
+    font-size: 1rem;
+    position: relative;
+
+}
+
+.c1 .b1 {
+    position: relative;
+
+    color: #ff640a;
+    font-size: 1.6rem;
+    border: 1px solid #ff640a;
+    background-color: #000000;
+
+    padding: 0.5rem 4rem;
+    border-radius: 5rem;
+}
+
+.c1 .b2 {
+    position: relative;
+
+    color: #76716e;
+    font-size: 1.6rem;
+    border: 1px solid #000000;
+    background-color: #000000;
+
+    padding: 0.2rem 4rem;
+    border-radius: 5rem;
+}
+
+.lista ul {
+    margin: 1rem;
+    text-align: start;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+
+}
+
+li {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+li::before {
+
+    color: #ff640a;
+    content: "✔";
+    width: 20px;
+    margin-right: 8px;
+
+}
+
+/* --------------------------------------- */
+
+.b11 {
+    position: relative;
+
+    color: #000000;
+    font-size: 1.6rem;
+    border: 1px solid #000000;
+    background-color: #ff640a;
+
+    padding: 0.5rem 4rem;
+    border-radius: 5rem;
+}
+
+.columnasunidas {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5rem;
+    justify-content: center;
+}
+
+.tf p {
+    color: #ffffff;
+    font-size: 1rem;
+
+    position: relative;
+    bottom: 26rem;
+}
+
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------ */
+/* section 5------------------------------------------------------------------------------------------------------------------------------- */
+.cajacinco {
+    display: flex;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+      
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin: 1rem;
+    text-align: center;
+    position: relative;
+    bottom: 10rem;
+}
+
+.foto2 img {
+    width: 140vw;
+}
+
+.cajacinco .titulo5 {
+    color: #ffffff;
+    font-size: 3rem;
+    display: flex;
+
+}
+
+.ppp p {
+
+    color: #ffffff;
+    font-size: 1.8rem;
+
+}
+
+
+.destacados {
+    display: flex;
+    justify-content: center;
+    margin: 2rem;
+
+}
+
+.bloque {
+    text-align: start;
+    margin: 2rem;
+
+}
+
+.foto img {
+    width: 40vw;
+    min-width: 15rem;
+
+}
+
+.titulo8 {
+    color: #ffffff;
+    font-size: 3rem;
+    margin: 2rem;
+    position: relative;
+    top: 10rem;
+}
+
+.txt {
+    color: #ffffff;
+    position: relative;
+    top: 10rem;
+
+
+}
+
+.cajacinco i {
+    font-size: 4rem;
+    color: #ffffff;
+    margin: 0.8rem;
+    position: relative;
+    top: 6rem;
+}
+
+.fondo0 img {
+    width: 100%;
+    position: relative;
+    top: 12rem;
+}
+
+/* ------------------------------------------------------------------------------------------------------ */
+/* section6--------------------------------------------------------------------------------------------------------------- */
+.cajaseis {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 3rem;
+
+}
+
+.cajaseis i {
+    color: #ffffff;
+    font-size: 4rem;
+}
+
+.cajaseis h2 {
+    font-size: 2.9rem;
+    margin: 1rem 1rem;
+}
+
+.cajaseis p {
+    font-size: 1.5rem;
+    margin: 1rem;
+}
+
+.fondo2 img {
+    width: 80vw;
+}
+
+.cajaseis h3 {
+    font-size: 2.5rem;
+}
+
+span {
+    color: #ff640a;
+}
+
+/*  ------------------------------------------------------------------------------------------------------------ */
+/* footer ----------------------------------------------------------------------------------------------------------------------- */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #76716e;
+    gap: 2rem;
+    position: relative;
+    top: 13rem;
+    font-size: 1.4rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.linea {
+
+    height: 0.1rem;
+    width: 89vw;
+    background-color: #76716e;
+    border: 1px solid #76716e;
+    position: relative;
+    top: 10rem;
+}
+
+.treminos {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+
+}
+
+.sony {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+
+select {
+    display: flex;
+
+    text-align: center;
+    font-size: 1.7rem;
+    color: #76716e;
+    background-color: #000000;
+    border: none;
+    border: none;
+    outline: none;
+    background: transparent;
+    appearance: none;
+}
+
+.n3 {
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}

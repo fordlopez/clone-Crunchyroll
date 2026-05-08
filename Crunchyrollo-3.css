@@ -1,0 +1,396 @@
+@media (min-width:900px) {
+
+    /* menu ---------------------------------------------------- */
+
+    .logo3 {
+        display: block;
+        width: 18rem;
+        height: 100%;
+        position: relative;
+        top: 1rem;
+
+
+
+
+    }
+
+    .logo img {
+        display: none;
+        width: 100%;
+        height: 4rem;
+        position: relative;
+        left: 2rem;
+        z-index: 20;
+
+    }
+
+    .menubotones {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .boton00 button {
+        color: rgb(255, 255, 255);
+        background-color: #0f0e0e;
+        padding: 1vw 5vw;
+        border: none;
+        border-radius: 5vw;
+    }
+
+    .boton0 button {
+        color: rgb(255, 255, 255);
+        background-color: #000000;
+        padding: 1vw 5vw;
+        border: 1px solid rgb(255, 255, 255);
+        border-radius: 5vw;
+    }
+
+    /* ----------------------------------------------------------------------- */
+
+    /* interfas-------------------------------------------------------------- */
+
+    /* section 1--------------------------------------------------------------------- */
+    .cajauno {
+        background-image: url(jpg/fondo\ definitibo.webp);
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        height: 60rem;
+        object-fit: cover;
+        display: block;
+
+        display: flex;
+
+        align-items: start;
+        justify-content: center;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 15rem;
+        position: relative;
+        left: 10rem;
+
+    }
+
+    .textouno {
+        color: #ffffff;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        padding: 0;
+        text-align: start;
+        font-size: 17px;
+        width: 70rem;
+    }
+
+
+
+    .boton1 {
+        background: #ff640a;
+        color: black;
+        border: none;
+        font-size: 1.8rem;
+        padding: 1rem 4rem;
+        border-radius: 5vw;
+        font-weight: bold;
+        cursor: pointer;
+        position: relative;
+        bottom: rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 1rem;
+        margin: 2rem;
+
+    }
+
+    .boton1 i {
+        color: #000000;
+        z-index: 4;
+
+    }
+
+
+
+    .parafouno {
+        display: flex;
+        text-align: start;
+        color: #ffffff;
+        padding: 1rem;
+        font-size: 1.4rem;
+        width: 50rem;
+        position: relative;
+        bottom: 26rem;
+
+    }
+
+    .cajauno h3 {
+        color: #ff640a;
+        text-align: start;
+        font-size: 3vw;
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    .boton2 {
+        color: #ff640a;
+        background: transparent;
+        border: none;
+        font-size: 1.5rem;
+        position: relative;
+        bottom: 20rem;
+        display: flex;
+        flex-direction: row-reverse;
+
+        position: absolute;
+
+    }
+
+    .boton2 i {
+        color: #ff640a;
+        font-size: 2rem;
+
+    }
+
+    /* ------------------------------------------------------------------------------------- */
+    /* section2---------------------------------------------------------------------------------- */
+    .cajados {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .textodos {
+        color: #ffffff;
+        font-size: 4rem;
+        text-align: center;
+        margin: 3rem;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        position: relative;
+        bottom: 10rem;
+    }
+
+    .parafodos {
+        color: #ffffff;
+        width: 90rem;
+        font-size: 2.5rem;
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin: 1rem 5rem;
+        position: relative;
+        bottom: 10rem;
+    }
+
+    .boton3 {
+        color: #000000;
+        background-color: #ff640a;
+        border: 1px solid black;
+        border-radius: 5rem;
+        font-size: 1.3rem;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        position: relative;
+        padding: 1.5rem 2rem;
+        margin: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+
+        display: flex;
+        flex-direction: row-reverse;
+
+    }
+
+    .boton3 i {
+        color: #000000;
+        font-size: 1.5rem;
+    }
+
+    /* ---------------------------------------------------------------------------------- */
+    /* section3-------------------------------------------------------------------------- */
+
+
+    /* ------------------------------------------------------------------------------------------- */
+
+    /* section 4--------------------------------------------------------------------------------------------------- */
+
+
+    /* ------------------------------------------------------------------------------------------------------------------------------------------------ */
+    /* section 5------------------------------------------------------------------------------------------------------------------------------- */
+    .cajacinco {
+        display: flex;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        margin: 1rem;
+        text-align: center;
+        text-align: center;
+    }
+
+    .cajacinco .titulo5 {
+        color: #ffffff;
+        font-size: 4.5rem;
+        display: flex;
+
+    }
+
+    .ppp p {
+        color: #ffffff;
+        font-size: 2rem;
+
+    }
+
+
+    .destacados {
+        display: flex;
+        justify-content: center;
+        margin: 2rem;
+
+    }
+
+    .bloque {
+        text-align: start;
+        margin: 2rem;
+
+    }
+
+    .foto img {
+        width: 10vw;
+        min-width: 15rem;
+
+
+
+
+    }
+
+    /* secion especial ------------------------------------------------------------------------------------------ */
+    .foto2 img {
+        width: 100%;
+    }
+
+    /* ------------------------------------------------------------------------------------------------------------------- */
+    .fondo0 img {
+        height: 60vw;
+        position: relative;
+        top: 12rem;
+    }
+
+    /* ------------------------------------------------------------------------------------------------------ */
+    /* section6--------------------------------------------------------------------------------------------------------------- */
+    .cajaseis {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: #ffffff;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 3rem;
+
+    }
+
+    .cajaseis i {
+        color: #ffffff;
+        font-size: 4rem;
+    }
+
+    .cajaseis h2 {
+        font-size: 2.9rem;
+        margin: 1rem 1rem;
+    }
+
+    .cajaseis p {
+        font-size: 1.5rem;
+        margin: 1rem;
+    }
+
+    .fondo2 img {
+        width: 90vw;
+    }
+
+    .cajaseis h3 {
+        font-size: 2.5rem;
+    }
+
+    span {
+        color: #ff640a;
+    }
+
+
+    /*  ------------------------------------------------------------------------------------------------------------ */
+    /* footer ----------------------------------------------------------------------------------------------------------------------- */
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #76716e;
+        gap: 2rem;
+        position: relative;
+        top: 13rem;
+        font-size: 1.4rem;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .treminos {
+        display: flex;
+        flex-direction: row;
+        gap: 6rem;
+
+
+    }
+
+    .sony {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        justify-content: space-between;
+        position: relative;
+        top: 5rem;
+    }
+
+
+
+    .linea {
+        height: 0.1rem;
+        width: 89vw;
+        background-color: #76716e;
+        border: 1px solid #76716e;
+        position: relative;
+        top: 5rem;
+
+    }
+
+    .sony h2 {
+        width: 20rem;
+        position: absolute;
+        right: 38rem;
+    }
+
+    select {
+        display: flex;
+
+        font-size: 1.7rem;
+        color: #76716e;
+        background-color: #000000;
+        border: none;
+        border: none;
+        outline: none;
+        background: transparent;
+        appearance: none;
+        position: relative;
+        left: 28rem;
+    }
+
+    .n3 {
+        text-align: center;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        position: relative;
+
+    }
+
+}

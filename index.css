@@ -1,0 +1,31 @@
+body{
+ padding: 5rem;
+ display: flex;
+ flex-direction: column;
+ background-color: black;
+ 
+}
+
+.uno{
+    background-color: aqua;
+    border-radius: 10px;
+    width: 30px;
+    position: relative;
+    bottom: 10px;
+}
+
+.dos{
+background-color: blueviolet;
+}
+
+.btn-danger{
+    background-color: aqua;
+}
+
+.btn-group button{
+    background-color: aqua;
+}
+
+.container-fluid{
+    background-color: aqua;
+}
